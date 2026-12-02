@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import Button from '../components/Button.jsx';
+import LogoUninassau from '../components/LogoUninassau.jsx';
 import { useAuth } from '../context/AuthContext.jsx';
 import { mensagemDoErro } from '../services/http.js';
 
@@ -41,6 +42,7 @@ export default function Login() {
   return (
     <main className="login" id="conteudo">
       <form className="cartao formulario" onSubmit={enviar} aria-labelledby="titulo-login">
+        <LogoUninassau />
         <h1 id="titulo-login">Entrar</h1>
         <p className="ajuda">Acesso restrito a atendentes e ao gestor.</p>
 

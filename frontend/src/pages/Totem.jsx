@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Button from '../components/Button.jsx';
+import LogoUninassau from '../components/LogoUninassau.jsx';
 import StatusBanner from '../components/StatusBanner.jsx';
 import TicketBadge from '../components/TicketBadge.jsx';
 import { usePolling } from '../hooks/usePolling.js';
@@ -49,6 +50,7 @@ export default function Totem() {
   if (emitida) {
     return (
       <main className="totem" id="conteudo">
+        <LogoUninassau />
         <section className="totem-senha" role="status" aria-live="polite">
           <h1 ref={tituloSenha} tabIndex={-1}>
             Sua senha
@@ -72,6 +74,7 @@ export default function Totem() {
 
   return (
     <main className="totem" id="conteudo">
+      <LogoUninassau />
       <h1>Retire sua senha</h1>
       <p className="subtitulo">Toque no tipo de atendimento desejado</p>
 

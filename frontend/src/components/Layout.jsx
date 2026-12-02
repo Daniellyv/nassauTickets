@@ -1,6 +1,7 @@
 import { Link, NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext.jsx';
 import Button from './Button.jsx';
+import LogoUninassau from './LogoUninassau.jsx';
 
 /** Estrutura das telas internas (atendente e gestor): cabeçalho, navegação e conteúdo. */
 export default function Layout() {
@@ -18,6 +19,7 @@ export default function Layout() {
         Pular para o conteúdo
       </a>
       <header className="cabecalho">
+        <LogoUninassau somenteBrasao />
         <Link to="/" className="marca" aria-label="nassauTickets, página inicial">
           <img src="/favicon.svg" alt="" width="32" height="32" />
           nassauTickets
