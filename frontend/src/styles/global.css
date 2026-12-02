@@ -284,6 +284,29 @@ fieldset label {
   font-size: 1.15rem;
   text-decoration: none;
 }
+/* ---------- Logo UNINASSAU ---------- */
+.logo-uninassau {
+  display: block;
+  width: 12rem;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 1.5rem;
+}
+.logo-brasao {
+  width: auto;
+  height: 2.75rem;
+}
+.painel-marca {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.painel-marca .logo-brasao {
+  height: 5rem;
+}
+.painel-topo {
+  flex-wrap: wrap;
+}
 .menu {
   display: flex;
   flex-wrap: wrap;
@@ -591,7 +614,7 @@ fieldset label {
 .painel-topo {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
 }
 .painel-topo h1 {
   font-size: 2rem;

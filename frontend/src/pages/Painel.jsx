@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Button from '../components/Button.jsx';
+import LogoUninassau from '../components/LogoUninassau.jsx';
 import StatusBanner from '../components/StatusBanner.jsx';
 import TicketBadge from '../components/TicketBadge.jsx';
 import { usePolling } from '../hooks/usePolling.js';
@@ -56,7 +57,10 @@ export default function Painel() {
   return (
     <main className="painel" id="conteudo">
       <header className="painel-topo">
-        <h1>Chamadas</h1>
+        <div className="painel-marca">
+          <LogoUninassau somenteBrasao />
+          <h1>Chamadas</h1>
+        </div>
         <time dateTime={agora.toISOString()}>
           {agora.toLocaleTimeString('pt-BR', { timeZone: 'America/Recife' })}
         </time>
